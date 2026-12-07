@@ -1,1 +1,178 @@
-{"app":{"demo":"Demo lookbook — all looks and prices are examples, no real orders","name":"SOLÈNE","tagline":"Look Ring · Resort 2027"},"bag":{"checkout":"Checkout (demo)","continueShopping":"Continue browsing","demoNote":"Demo checkout — no payment is taken and no order is really placed.","email":"Email","emailPlaceholder":"you@example.com","empty":"Your bag is empty.","emptyHint":"Pick a look and add the whole set to your bag.","invalidEmail":"Please enter a valid email address.","invalidName":"Please enter your name.","name":"Full name","namePlaceholder":"Your name","orderNumber":"Order number","orderPlaced":"Demo order placed!","orderThanks":"Thank you — this was a demo, so nothing is on its way. Your bag has been cleared.","placeOrder":"Place demo order","qty":"Qty","remove":"Remove","subtotal":"Subtotal","title":"Your bag"},"footer":{"demoNote":"Demo lookbook — original rebuild from the reel frames. All looks and prices are examples.","invalid":"Please enter a valid email address.","newsletter":"The Resort letter","newsletterText":"One letter a season: new looks, fabric notes and private previews. No spam.","placeholder":"you@example.com","rights":"Solène Look Ring. All rights reserved.","subscribe":"Subscribe","success":"You are on the list — welcome to Resort 2027!"},"hero":{"addLook":"Add the look","added":"Added to bag","counterLabel":"of eight looks","dragHint":"Drag the ring, or use the arrows, to spin through the looks","eyebrow":"Shopify Lookbook · Solène Ring","sub":"Eight ways to wear it — one ring, eight complete looks. Spin the ring, tap a look, and take the whole set home.","title1":"Eight ways","title2":"to wear it."},"looks":{"addToBag":"Add the look to bag","added":"Added to bag","gridSubtitle":"Every look in the ring. Tap any card to bring it to the front.","gridTitle":"All eight looks","pieces":"Pieces","selectLook":"Select this look","setLabel":"The set","total":"Look total"},"nav":{"bag":"Bag","collection":"Collection","lookRing":"Look Ring","menu":"Menu","offDuty":"Off Duty"},"offDuty":{"addToBag":"Add the set to bag","subtitle":"The same Solène ease, off duty — soft knits, denim and linen for slow days.","title":"Off duty"},"sets":{"look1":{"desc":"Soft tailoring in warm sand — a suit that feels like late afternoon light.","name":"The Sand set","piece1":"Tailored blazer","piece2":"Wide-leg trousers","piece3":"Silk camisole"},"look2":{"desc":"Pale sky blue, cut clean — cool, calm and made for long resort days.","name":"The Sky set","piece1":"Relaxed blazer","piece2":"Pleated midi skirt","piece3":"Cotton poplin shirt"},"look3":{"desc":"Butter yellow, soft as morning — the lightest set in the collection.","name":"The Butter set","piece1":"Soft knit cardigan","piece2":"High-waist trousers","piece3":"Ribbed vest top"},"look4":{"desc":"Deep ink, sharp lines — evening tailoring with a quiet edge.","name":"The Ink set","piece1":"Sharp-shoulder blazer","piece2":"Slim tailored trousers","piece3":"Silk slip top"},"look5":{"desc":"Warm terracotta, sun-baked — the colour of clay and late summer.","name":"The Terracotta set","piece1":"Relaxed linen blazer","piece2":"Wide-leg linen trousers","piece3":"Satin camisole"},"look6":{"desc":"Off duty, dressed up a little — classic denim, softened with silk.","name":"Off Duty Denim","piece1":"Oversized denim jacket","piece2":"Straight-leg jeans","piece3":"Silk camisole"},"look7":{"desc":"A garden in a dress — soft florals, linen layers and woven sandals.","name":"The Garden set","piece1":"Floral midi dress","piece2":"Linen overshirt","piece3":"Woven sandals"},"look8":{"desc":"After dark — satin, a draped shawl and heels that catch the light.","name":"The Evening set","piece1":"Satin slip dress","piece2":"Draped shawl","piece3":"Heeled mules"},"off1":{"desc":"Weekend denim, head to toe — soft, worn-in and easy.","name":"Weekend Denim","piece1":"Denim shirt","piece2":"White cotton tee","piece3":"Relaxed jeans"},"off2":{"desc":"Linen for slow Sundays — breathable, crumpled in the right way.","name":"Sunday Linen","piece1":"Linen shirt","piece2":"Linen shorts","piece3":"Canvas sneakers"},"off3":{"desc":"The coffee-run uniform — a cosy knit, leggings and trainers.","name":"Coffee Run","piece1":"Knit sweater","piece2":"Soft leggings","piece3":"Trainers"}},"ui":{"close":"Close","favourite":"Save to favourites","favourited":"Saved to favourites","next":"Next look","prev":"Previous look"}}
+{
+  "nav": {
+    "links": [
+      "The ring",
+      "Stones",
+      "Visit"
+    ],
+    "cta": "Book a fitting",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "Switch to Arabic"
+  },
+  "hero": {
+    "eyebrow": "Bespoke rings · Cairo",
+    "title": "A ring made for one hand, from one stone.",
+    "subtitle": "Solene sets a single stone you choose with a band cut to the finger it will live on. Three fittings, four weeks, and a stone you can trace to the dealer who found it.",
+    "specs": [
+      {
+        "label": "Fittings",
+        "value": "Three"
+      },
+      {
+        "label": "Lead time",
+        "value": "4 – 5 weeks"
+      },
+      {
+        "label": "Stones",
+        "value": "One, chosen with you"
+      }
+    ],
+    "cta": "See the settings",
+    "photoAlt": "A gold ring with a single stone on a pale surface"
+  },
+  "rail": {
+    "eyebrow": "The work",
+    "title": "Cut, set, polished by hand",
+    "items": [
+      {
+        "caption": "Wax carving, first pass"
+      },
+      {
+        "caption": "The stone under the loupe"
+      },
+      {
+        "caption": "Setting, 18k gold"
+      },
+      {
+        "caption": "Final polish, Zamalek"
+      }
+    ]
+  },
+  "specs": {
+    "eyebrow": "What you get",
+    "title": "Written on the card",
+    "rows": [
+      {
+        "label": "Metal",
+        "value": "18k yellow, rose or white gold, recycled"
+      },
+      {
+        "label": "Stone",
+        "value": "One centre stone, 0.3 – 2.0 ct, chosen in person"
+      },
+      {
+        "label": "Setting",
+        "value": "Four settings: solitaire, bezel, pavé shoulder, tension"
+      },
+      {
+        "label": "Band",
+        "value": "1.8 mm or 2.4 mm, cut to your finger size"
+      },
+      {
+        "label": "Engraving",
+        "value": "Inside the band, Arabic or Latin, up to 24 characters"
+      },
+      {
+        "label": "Papers",
+        "value": "Stone certificate, metal receipt, resize for life"
+      }
+    ]
+  },
+  "craft": {
+    "eyebrow": "The bench",
+    "title": "Four weeks is mostly waiting for you",
+    "body": "The first fitting is a conversation and a measurement. The second is a wax model on your hand, which is the only way to know whether a 2.4 mm band looks right on a size 48 finger. The third is the finished ring, and one free resize within a year.",
+    "body2": "Stones come from two dealers we have worked with for nine years. You see three to five stones in daylight, not under a jeweller's lamp, before anything is set.",
+    "photoAlt": "A jeweller setting a stone with a loupe",
+    "photoAlt2": "A wax ring model on a bench",
+    "caption": "Bench, Zamalek"
+  },
+  "lineup": {
+    "eyebrow": "Settings",
+    "title": "Four settings, one stone",
+    "intro": "The stone decides more than the setting. Start there, then choose how it is held.",
+    "items": [
+      {
+        "name": "Solitaire",
+        "meta": "Four claw · from EGP 34,000",
+        "detail": "The stone sits high and takes all the light. Best for a round or oval above 0.7 ct, where the cut is worth showing.",
+        "price": "from EGP 34,000"
+      },
+      {
+        "name": "Bezel",
+        "meta": "Full surround · from EGP 38,000",
+        "detail": "A metal rim all the way around. It protects the edge, sits flat on the hand, and suits work with your hands.",
+        "price": "from EGP 38,000"
+      },
+      {
+        "name": "Pavé shoulder",
+        "meta": "Set shoulders · from EGP 46,000",
+        "detail": "Small stones down both shoulders, set by hand. The most work on the bench and the one that reads as an heirloom.",
+        "price": "from EGP 46,000"
+      }
+    ]
+  },
+  "enquire": {
+    "eyebrow": "Visit",
+    "title": "By appointment, in Zamalek",
+    "body": "Fittings are one hour, one client at a time. Bring a photo of the hand and any ring that already fits.",
+    "note": "No deposit until the stone is chosen."
+  },
+  "form": {
+    "name": "Name",
+    "email": "Email",
+    "message": "What you have in mind",
+    "namePlaceholder": "Karim Mohamady",
+    "emailPlaceholder": "you@example.com",
+    "messagePlaceholder": "Engagement ring, oval stone, size 48.",
+    "submit": "Book a fitting",
+    "success": "Thank you. We reply with two fitting times this week.",
+    "error": "Check the name and email, then send again."
+  },
+  "footer": {
+    "blurb": "Solene makes bespoke rings in Zamalek: one stone you choose in daylight, a band cut to your finger, three fittings and four weeks.",
+    "columns": [
+      {
+        "title": "Rings",
+        "links": [
+          "Solitaire",
+          "Bezel",
+          "Pavé shoulder",
+          "Tension"
+        ]
+      },
+      {
+        "title": "Atelier",
+        "links": [
+          "The bench",
+          "Stones",
+          "Resizing",
+          "Care"
+        ]
+      },
+      {
+        "title": "Contact",
+        "links": [
+          "Book a fitting",
+          "WhatsApp",
+          "Instagram"
+        ]
+      }
+    ],
+    "copyright": "© 2026 Solene, Cairo",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "cookieText": "Two values in your browser: the language you picked and this notice. No tracking, no adverts.",
+    "cookieAccept": "Accept",
+    "cookieDecline": "Decline",
+    "legalClose": "Close",
+    "privacyBody": "This page keeps the language you chose and whether you dismissed this notice in localStorage. Nothing is sent to a server.\n\nNo analytics or advertising scripts run here. The form on this page is a demonstration: it validates what you type and then discards it on reload.\n\nPhotography is licensed under the Unsplash licence and stored with the site.",
+    "termsBody": "This site is a design demonstration. Nothing here sells anything, takes payment or ships a product, and prices, specifications, staff and stock are illustrative.\n\nThe design and copy are a portfolio sample; commercial reuse should be agreed with the repository owner."
+  },
+  "meta": {
+    "title": "SOLENE — A ring made for one hand, from one stone.",
+    "description": "Solene sets a single stone you choose with a band cut to the finger it will live on. Three fittings, four weeks, and a stone you can trace to the dealer who found it."
+  }
+}
