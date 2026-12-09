@@ -87,7 +87,7 @@ export const en = {
     "body": "The first fitting is a conversation and a measurement. The second is a wax model on your hand, which is the only way to know whether a 2.4 mm band looks right on a size 48 finger. The third is the finished ring, and one free resize within a year.",
     "body2": "Stones come from two dealers we have worked with for nine years. You see three to five stones in daylight, not under a jeweller's lamp, before anything is set.",
     "photoAlt": "A jeweller setting a stone with a loupe",
-    "photoAlt2": "A wax ring model on a bench",
+    "photoAlt2": "Hands threading a fine chain at a jeweller's bench",
     "caption": "Bench, Zamalek"
   },
   "lineup": {
@@ -268,7 +268,7 @@ const ar: Dict = {
     "body": "القياس الأول محادثة وقياس. الثاني نموذج شمع على يدك، وهي الطريقة الوحيدة لمعرفة إن كانت قصة ٢٫٤ مم تناسب إصبعًا مقاسه ٤٨. الثالث الخاتم النهائي، وتعديل مقاس مجاني خلال سنة.",
     "body2": "الأحجار من تاجرين نعمل معهما تسع سنوات. ترى ثلاثة إلى خمسة أحجار في ضوء النهار، لا تحت لمبة صائغ، قبل تثبيت أي شيء.",
     "photoAlt": "صايغ يثبت حجرًا بعدسة",
-    "photoAlt2": "نموذج خاتم من الشمع على طاولة",
+    "photoAlt2": "أيادٍ تُدخل سلسلة رفيعة على طاولة صايغ",
     "caption": "الطاولة، الزمالك"
   },
   "lineup": {
